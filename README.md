@@ -1,2 +1,18 @@
 # Binary-Search-Tree
 Collection of LeetCode questions to ace the coding interview! - Created using [LeetHub-3.0](https://github.com/raphaelheinz/LeetHub-3.0)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/harshaldhonge2007-sudo/Binary-Search-Tree/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/harshaldhonge2007-sudo/Binary-Search-Tree/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/harshaldhonge2007-sudo/Binary-Search-Tree/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
+<!---LeetCode Topics End-->
